@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexus Fitness: entrenamiento de alto rendimiento, coaches certificados y planes para todos los niveles. Supera tus límites.">
+  <meta name="theme-color" content="#111111">
+  <title>Nexus Fitness | Supera tus límites</title>
+
+  <!-- Open Graph (vista previa al compartir) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nexus Fitness | Supera tus límites">
+  <meta property="og:description" content="Entrenamiento de alto rendimiento, coaches certificados y una comunidad que no se rinde.">
+  <meta property="og:image" content="img/hero.jpg">
+  <meta property="og:locale" content="es_ES">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+
+  <!-- Tipografías: Montserrat para títulos y Poppins para textos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Precarga de la imagen principal del hero -->
+  <link rel="preload" as="image" href="img/hero.jpg">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Marca que JavaScript está disponible (permite animaciones progresivas) -->
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- Enlace de accesibilidad para saltar al contenido -->
+  <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+  <!-- ============================================================
+       1. HEADER / NAVEGACIÓN
+  ============================================================ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo">
+        <span class="logo__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6.5 6.5v11M3.5 9v5M17.5 6.5v11M20.5 9v5M6.5 12h11"/>
+          </svg>
+        </span>
+        <span class="logo__text">NEXUS <span>FITNESS</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="#inicio" class="nav__link is-active">Inicio</a></li>
+          <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+          <li><a href="#servicios" class="nav__link">Servicios</a></li>
+          <li><a href="#promocion" class="nav__link">Promoción</a></li>
+          <li><a href="#galeria" class="nav__link">Galería</a></li>
+          <li><a href="#testimonios" class="nav__link">Testimonios</a></li>
+          <li><a href="#contacto" class="nav__link">Contacto</a></li>
+          <li class="nav__cta-mobile"><a href="#contacto" class="btn btn--primary">Inscríbete</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contacto" class="btn btn--primary header__cta">Inscríbete</a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         2. HERO
+    ============================================================ -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Bienvenido a Nexus Fitness</p>
+
+          <h1 class="hero__title">
+            Tu límite<br>
+            <span>no existe.</span>
+          </h1>
+
+          <p class="hero__text">
+            Entrenamiento de alto rendimiento, coaches certificados y una comunidad que no se rinde.
+            Es hora de construir tu mejor versión.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#contacto" class="btn btn--primary">
+              Inscríbete ahora
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="#servicios" class="btn btn--ghost">Ver planes</a>
+          </div>
+        </div>
+
+        <!-- Estadísticas con contador animado -->
+        <div class="hero__stats" aria-label="Cifras de Nexus Fitness">
+          <div class="stat">
+            <span class="stat__number"><span data-counter="500">0</span>+</span>
+            <span class="stat__label">Socios activos</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number"><span data-counter="25">0</span></span>
+            <span class="stat__label">Entrenadores</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number"><span data-counter="10">0</span>+</span>
+            <span class="stat__label">Años de experiencia</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">24/7</span>
+            <span class="stat__label">Acceso al gym</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cinta animada decorativa -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Fuerza</span><span>Disciplina</span><span>Resultados</span><span>Comunidad</span><span>Constancia</span>
+        </div>
+        <div class="marquee__group">
+          <span>Fuerza</span><span>Disciplina</span><span>Resultados</span><span>Comunidad</span><span>Constancia</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         3. NOSOTROS
+    ============================================================ -->
+    <section class="section about" id="nosotros">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img src="img/nosotros.jpg" alt="Entrenador de Nexus Fitness guiando a una socia en su rutina" loading="lazy">
+          <div class="about__badge">
+            <strong>10+</strong>
+            <span>Años formando<br>atletas de verdad</span>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Nosotros</p>
+          <h2 class="section__title">Más que un gimnasio,<br><span class="text-accent">una mentalidad.</span></h2>
+          <p class="section__text">
+            En Nexus Fitness creemos que el cambio real ocurre cuando la disciplina se convierte en estilo de vida.
+            Desde 2016 combinamos instalaciones de primer nivel, tecnología de entrenamiento y un equipo humano
+            que te acompaña en cada repetición.
+          </p>
+
+          <ul class="about__features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Rutinas personalizadas
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Seguimiento de progreso
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Ambiente inclusivo
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+              Equipamiento premium
+            </li>
+          </ul>
+
+          <a href="#contacto" class="btn btn--primary">Agenda tu visita</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. SERVICIOS
+    ============================================================ -->
+    <section class="section services" id="servicios">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line" aria-hidden="true"></span>Servicios</p>
+          <h2 class="section__title">Elige tu <span class="text-accent">entrenamiento</span></h2>
+          <p class="section__text section__text--center">
+            Planes claros, sin letras pequeñas. Encuentra el servicio que se adapta a tus objetivos y empieza hoy.
+          </p>
+        </div>
+
+        <div class="services__grid" data-stagger>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="img/servicio-1.jpg" alt="Sala de musculación con mancuernas y bancos" loading="lazy">
+              <span class="service-card__price">$49<span>/mes</span></span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Fuerza</span>
+              <h3>Musculación &amp; Fuerza</h3>
+              <p>Sala equipada con peso libre y máquinas de última generación, con rutina diseñada a tu medida.</p>
+              <a href="#contacto" class="service-card__link">
+                Reservar plaza
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="img/servicio-2.jpg" alt="Área de cardio con cintas de correr" loading="lazy">
+              <span class="service-card__price">$39<span>/mes</span></span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Resistencia</span>
+              <h3>Cardio &amp; HIIT</h3>
+              <p>Sesiones de alta intensidad para quemar calorías, mejorar tu resistencia y sentirte con más energía.</p>
+              <a href="#contacto" class="service-card__link">
+                Reservar plaza
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="img/servicio-3.jpg" alt="Clase grupal de cross training con cuerdas" loading="lazy">
+              <span class="service-card__price">$55<span>/mes</span></span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Funcional</span>
+              <h3>Cross Training</h3>
+              <p>Entrenamiento funcional en grupo: fuerza, potencia y comunidad en cada clase. Nunca entrenas solo.</p>
+              <a href="#contacto" class="service-card__link">
+                Reservar plaza
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="img/servicio-4.jpg" alt="Persona practicando yoga en una sala tranquila" loading="lazy">
+              <span class="service-card__price">$35<span>/mes</span></span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Bienestar</span>
+              <h3>Yoga &amp; Movilidad</h3>
+              <p>Equilibra cuerpo y mente. Mejora tu flexibilidad, postura y recuperación con clases guiadas.</p>
+              <a href="#contacto" class="service-card__link">
+                Reservar plaza
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="img/servicio-5.jpg" alt="Entrenador personal asistiendo a un cliente" loading="lazy">
+              <span class="service-card__price">$69<span>/mes</span></span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Premium</span>
+              <h3>Entrenamiento Personal</h3>
+              <p>Un coach dedicado diseña y ajusta tu plan sesión a sesión. El camino más rápido a tus objetivos.</p>
+              <a href="#contacto" class="service-card__link">
+                Reservar plaza
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img src="img/servicio-6.jpg" alt="Comida saludable preparada para plan nutricional" loading="lazy">
+              <span class="service-card__price">$45<span>/mes</span></span>
+            </div>
+            <div class="service-card__body">
+              <span class="service-card__tag">Nutrición</span>
+              <h3>Asesoría Nutricional</h3>
+              <p>Planes de alimentación realistas, alineados a tu entrenamiento y a tu estilo de vida.</p>
+              <a href="#contacto" class="service-card__link">
+                Reservar plaza
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. BENEFICIOS
+    ============================================================ -->
+    <section class="section benefits" id="beneficios">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line" aria-hidden="true"></span>¿Por qué Nexus?</p>
+          <h2 class="section__title">Tres razones para <span class="text-accent">quedarte</span></h2>
+        </div>
+
+        <div class="benefits__grid" data-stagger>
+
+          <article class="benefit reveal">
+            <span class="benefit__num" aria-hidden="true">01</span>
+            <div class="benefit__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6.5 6.5v11M3.5 9v5M17.5 6.5v11M20.5 9v5M6.5 12h11"/>
+              </svg>
+            </div>
+            <h3>Equipamiento de última generación</h3>
+            <p>Máquinas premium, zona funcional y un área de peso libre pensada para entrenar sin esperas.</p>
+          </article>
+
+          <article class="benefit reveal">
+            <span class="benefit__num" aria-hidden="true">02</span>
+            <div class="benefit__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Entrenadores certificados</h3>
+            <p>Coaches con experiencia real que corrigen tu técnica, ajustan tu plan y celebran tus avances.</p>
+          </article>
+
+          <article class="benefit reveal">
+            <span class="benefit__num" aria-hidden="true">03</span>
+            <div class="benefit__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+              </svg>
+            </div>
+            <h3>Acceso total 24/7</h3>
+            <p>Tu horario no es excusa. Entra cuando quieras con acceso seguro y vigilancia las 24 horas.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. PROMOCIÓN DESTACADA
+    ============================================================ -->
+    <section class="section promo" id="promocion">
+      <div class="container promo__inner">
+        <div class="promo__content reveal">
+          <span class="promo__badge">Oferta limitada</span>
+          <h2 class="section__title">Plan anual con <span class="text-accent">30% OFF</span></h2>
+          <p class="section__text">
+            Todo lo que necesitas para transformar tu año: acceso ilimitado, coaching y nutrición en un solo plan.
+          </p>
+
+          <div class="promo__price">
+            <strong>$349</strong>
+            <s>$499</s>
+            <span>/ año</span>
+          </div>
+
+          <ul class="promo__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Acceso ilimitado 12 meses</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>2 sesiones de coaching</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Evaluación física trimestral</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Plan nutricional inicial</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Sin matrícula de inscripción</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Acceso a clases grupales</li>
+          </ul>
+        </div>
+
+        <div class="promo__countdown reveal">
+          <p class="promo__countdown-title">La oferta termina en</p>
+          <div class="countdown" id="countdown" aria-live="off">
+            <div class="countdown__item">
+              <span class="countdown__num" id="cd-days">00</span>
+              <span class="countdown__label">Días</span>
+            </div>
+            <div class="countdown__item">
+              <span class="countdown__num" id="cd-hours">00</span>
+              <span class="countdown__label">Horas</span>
+            </div>
+            <div class="countdown__item">
+              <span class="countdown__num" id="cd-minutes">00</span>
+              <span class="countdown__label">Minutos</span>
+            </div>
+            <div class="countdown__item">
+              <span class="countdown__num" id="cd-seconds">00</span>
+              <span class="countdown__label">Segundos</span>
+            </div>
+          </div>
+          <a href="#contacto" class="btn btn--primary btn--block">Quiero esta oferta</a>
+          <p class="promo__note">Promoción válida hasta fin de mes o agotar cupos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. GALERÍA
+    ============================================================ -->
+    <section class="section gallery" id="galeria">
+      <div class="container">
+        <div class="section__head section__head--left reveal">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Galería</p>
+          <h2 class="section__title">Así se entrena en <span class="text-accent">Nexus</span></h2>
+          <p class="section__text">Haz clic en una foto para verla en grande.</p>
+        </div>
+
+        <div class="gallery__grid" data-stagger>
+
+          <button class="gallery__item gallery__item--wide reveal" type="button" data-caption="Sala de pesas" aria-label="Ampliar foto: Sala de pesas">
+            <img src="img/galeria-1.jpg" alt="Sala de pesas de Nexus Fitness" loading="lazy">
+            <span class="gallery__overlay">Sala de pesas</span>
+            <span class="gallery__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+
+          <button class="gallery__item gallery__item--wide reveal" type="button" data-caption="Zona funcional" aria-label="Ampliar foto: Zona funcional">
+            <img src="img/galeria-2.jpg" alt="Zona funcional con cuerdas y kettlebells" loading="lazy">
+            <span class="gallery__overlay">Zona funcional</span>
+            <span class="gallery__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+
+          <button class="gallery__item reveal" type="button" data-caption="Clases grupales" aria-label="Ampliar foto: Clases grupales">
+            <img src="img/galeria-3.jpg" alt="Clase grupal en Nexus Fitness" loading="lazy">
+            <span class="gallery__overlay">Clases grupales</span>
+            <span class="gallery__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+
+          <button class="gallery__item reveal" type="button" data-caption="Zona de cardio" aria-label="Ampliar foto: Zona de cardio">
+            <img src="img/galeria-4.jpg" alt="Zona de cardio con equipos modernos" loading="lazy">
+            <span class="gallery__overlay">Zona de cardio</span>
+            <span class="gallery__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+
+          <button class="gallery__item reveal" type="button" data-caption="Entrenamiento personal" aria-label="Ampliar foto: Entrenamiento personal">
+            <img src="img/galeria-5.jpg" alt="Sesión de entrenamiento personal" loading="lazy">
+            <span class="gallery__overlay">Entrenamiento personal</span>
+            <span class="gallery__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+
+          <button class="gallery__item reveal" type="button" data-caption="Área de estiramiento" aria-label="Ampliar foto: Área de estiramiento">
+            <img src="img/galeria-6.jpg" alt="Área de estiramiento y recuperación" loading="lazy">
+            <span class="gallery__overlay">Área de estiramiento</span>
+            <span class="gallery__zoom" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. TESTIMONIOS (EJEMPLOS)
+    ============================================================ -->
+    <section class="section testimonials" id="testimonios">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow__line" aria-hidden="true"></span>Testimonios</p>
+          <h2 class="section__title">Historias que <span class="text-accent">inspiran</span></h2>
+          <p class="section__text section__text--center testimonials__note">
+            Los siguientes testimonios son ficticios y se incluyen únicamente como ejemplo.
+          </p>
+        </div>
+
+        <div class="testimonials__grid" data-stagger>
+
+          <article class="testimonial reveal">
+            <span class="testimonial__badge">Ejemplo</span>
+            <div class="testimonial__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testimonial__quote">
+              “Llevo seis meses entrenando en Nexus y nunca había sido tan constante. Los coaches te conocen
+              por tu nombre y ajustan la rutina cada semana. El cambio no es solo físico.”
+            </p>
+            <div class="testimonial__author">
+              <span class="avatar" aria-hidden="true">AR</span>
+              <div>
+                <strong>Andrea R.</strong>
+                <span>32 años · Miembro desde 2025</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial reveal">
+            <span class="testimonial__badge">Ejemplo</span>
+            <div class="testimonial__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testimonial__quote">
+              “Probé varios gimnasios y ninguno me enganchó como este. La zona funcional es increíble y el
+              ambiente te empuja a dar un poco más cada día. Bajé 12 kilos sin darme cuenta.”
+            </p>
+            <div class="testimonial__author">
+              <span class="avatar" aria-hidden="true">CM</span>
+              <div>
+                <strong>Carlos M.</strong>
+                <span>41 años · Miembro desde 2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial reveal">
+            <span class="testimonial__badge">Ejemplo</span>
+            <div class="testimonial__stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testimonial__quote">
+              “El plan nutricional cambió mi relación con la comida. No se trata de dietas imposibles,
+              sino de aprender a sostener hábitos. Hoy entreno por gusto, no por obligación.”
+            </p>
+            <div class="testimonial__author">
+              <span class="avatar" aria-hidden="true">ST</span>
+              <div>
+                <strong>Sofía T.</strong>
+                <span>27 años · Miembro desde 2025</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. CONTACTO Y HORARIOS + FORMULARIO
+    ============================================================ -->
+    <section class="section contact" id="contacto">
+      <div class="container">
+        <div class="section__head section__head--left reveal">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Contacto</p>
+          <h2 class="section__title">Da el primer <span class="text-accent">paso</span></h2>
+          <p class="section__text">Escríbenos y te ayudamos a elegir el plan perfecto para ti.</p>
+        </div>
+
+        <div class="contact__grid">
+
+          <!-- Información y horarios -->
+          <div class="contact__info reveal">
+            <div class="contact__cards">
+              <div class="contact-card">
+                <span class="contact-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3>Dirección</h3>
+                  <p>Av. Reforma 1234, Col. Centro</p>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3>Teléfono</h3>
+                  <p><a href="tel:+525512345678">+52 55 1234 5678</a></p>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/>
+                  </svg>
+                </span>
+                <div>
+                  <h3>Correo</h3>
+                  <p><a href="mailto:hola@nexusfitness.com">hola@nexusfitness.com</a></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="hours">
+              <h3>Horarios de atención</h3>
+              <table>
+                <tbody>
+                  <tr><td>Lunes a Viernes</td><td>6:00 – 23:00</td></tr>
+                  <tr><td>Sábado</td><td>7:00 – 21:00</td></tr>
+                  <tr><td>Domingo</td><td>8:00 – 14:00</td></tr>
+                  <tr><td>Días festivos</td><td>8:00 – 12:00</td></tr>
+                </tbody>
+              </table>
+              <p class="hours__note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/>
+                </svg>
+                Socios con plan 24/7 tienen acceso libre fuera de horario.
+              </p>
+            </div>
+          </div>
+
+          <!-- Formulario validado -->
+          <div class="contact__form-wrap reveal">
+            <h3 class="form__title">Solicita tu inscripción</h3>
+            <p class="form__intro">Completa el formulario y te contactaremos en menos de 24 horas.</p>
+
+            <form class="form" id="contactForm" novalidate>
+              <div class="form__row">
+                <div class="field">
+                  <label for="nombre">Nombre completo</label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name">
+                  <span class="field__error" data-error-for="nombre"></span>
+                </div>
+
+                <div class="field">
+                  <label for="email">Correo electrónico</label>
+                  <input type="email" id="email" name="email" placeholder="tu@correo.com" autocomplete="email">
+                  <span class="field__error" data-error-for="email"></span>
+                </div>
+              </div>
+
+              <div class="form__row">
+                <div class="field">
+                  <label for="telefono">Teléfono</label>
+                  <input type="tel" id="telefono" name="telefono" placeholder="+52 55 0000 0000" autocomplete="tel">
+                  <span class="field__error" data-error-for="telefono"></span>
+                </div>
+
+                <div class="field">
+                  <label for="servicio">Servicio de interés</label>
+                  <select id="servicio" name="servicio">
+                    <option value="" selected disabled>Selecciona una opción</option>
+                    <option value="musculacion">Musculación &amp; Fuerza</option>
+                    <option value="cardio">Cardio &amp; HIIT</option>
+                    <option value="cross">Cross Training</option>
+                    <option value="yoga">Yoga &amp; Movilidad</option>
+                    <option value="personal">Entrenamiento Personal</option>
+                    <option value="nutricion">Asesoría Nutricional</option>
+                    <option value="anual">Plan Anual 30% OFF</option>
+                  </select>
+                  <span class="field__error" data-error-for="servicio"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="mensaje">Cuéntanos tu objetivo</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Ej. Quiero ganar fuerza y mejorar mi condición física..."></textarea>
+                <span class="field__error" data-error-for="mensaje"></span>
+              </div>
+
+              <div class="checkbox">
+                <input type="checkbox" id="privacidad" name="privacidad">
+                <label for="privacidad">Acepto la política de privacidad y el tratamiento de mis datos para ser contactado.</label>
+              </div>
+              <span class="field__error" data-error-for="privacidad"></span>
+
+              <button type="submit" class="btn btn--primary btn--block">
+                Enviar solicitud
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                </svg>
+              </button>
+
+              <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+              <p class="form__note">Formulario demostrativo: los datos no se envían a ningún servidor.</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       12. FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <a href="#inicio" class="logo">
+            <span class="logo__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6.5 6.5v11M3.5 9v5M17.5 6.5v11M20.5 9v5M6.5 12h11"/>
+              </svg>
+            </span>
+            <span class="logo__text">NEXUS <span>FITNESS</span></span>
+          </a>
+          <p>Entrenamiento de alto rendimiento para personas que decidieron no ponerse límites.</p>
+          <div class="footer__social">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18a5 5 0 1 0 4-4.9V3h3a5 5 0 0 0 5 5"/>
+              </svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22.5 7.4a2.8 2.8 0 0 0-2-2C18.8 5 12 5 12 5s-6.8 0-8.5.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 4.6 2.8 2.8 0 0 0 2 2C5.2 19 12 19 12 19s6.8 0 8.5-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-4.6z"/><path d="M10 15V9l5 3-5 3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#promocion">Promoción</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="#servicios">Musculación &amp; Fuerza</a></li>
+            <li><a href="#servicios">Cardio &amp; HIIT</a></li>
+            <li><a href="#servicios">Cross Training</a></li>
+            <li><a href="#servicios">Yoga &amp; Movilidad</a></li>
+            <li><a href="#servicios">Entrenamiento Personal</a></li>
+            <li><a href="#servicios">Asesoría Nutricional</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>Contacto</h4>
+          <ul class="footer__contact">
+            <li>Av. Reforma 1234,<br>Col. Centro</li>
+            <li><a href="tel:+525512345678">+52 55 1234 5678</a></li>
+            <li><a href="mailto:hola@nexusfitness.com">hola@nexusfitness.com</a></li>
+            <li>Lun–Vie · 6:00 – 23:00</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="year">2026</span> Nexus Fitness. Todos los derechos reservados.</p>
+        <p>Diseñado para entrenar sin excusas.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       11. BOTÓN DE WHATSAPP
+  ============================================================ -->
+  <a class="whatsapp" href="https://wa.me/525512345678?text=Hola%20Nexus%20Fitness%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20inscripci%C3%B3n."
+     target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+    <span class="whatsapp__tooltip" aria-hidden="true">¿Hablamos?</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.334.101 11.893c0 2.096.549 4.142 1.595 5.945L0 24l6.335-1.652a11.9 11.9 0 0 0 5.71 1.447h.006c6.585 0 11.946-5.336 11.949-11.896a11.8 11.8 0 0 0-3.48-8.45zm-8.475 18.33h-.004a9.9 9.9 0 0 1-5.031-1.378l-.361-.214-3.741.98 1.005-3.65-.235-.374a9.86 9.86 0 0 1-1.514-5.26c.002-5.45 4.459-9.885 9.944-9.885a9.86 9.86 0 0 1 7.022 2.91 9.83 9.83 0 0 1 2.909 6.99c-.003 5.45-4.46 9.884-9.994 9.884z"/>
+    </svg>
+  </a>
+
+  <!-- ============================================================
+       LIGHTBOX DE LA GALERÍA
+  ============================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galería ampliada" hidden>
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Cerrar galería">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" type="button" aria-label="Foto anterior">&#10094;</button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" type="button" aria-label="Foto siguiente">&#10095;</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
